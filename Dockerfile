@@ -17,4 +17,4 @@ EXPOSE ${NODEuPORT}
 EXPOSE ${VITEuPORT}
 
 # Command to run the app
-CMD ["npm", "run", "dev"]
+CMD ["npm", "start"]
